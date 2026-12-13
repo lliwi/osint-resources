@@ -1272,6 +1272,18 @@
         "categoria": "empresas",
         "input_types": ["nombre empresa"],
         "output_types": ["información de la empresa"]
+    },
+    "UserSearch": {
+        "descripcion": "Plataforma OSINT para investigar nombres de usuario, correos y teléfonos con fuentes de datos premium integradas. Algunas búsquedas de usuario no requieren cuenta; el acceso completo requiere una cuenta y los datos premium son de pago. Los resultados son pistas que deben corroborarse.",
+        "url": "https://usersearch.com/",
+        "categoria": "herramientas",
+        "input_types": [
+            "usuario",
+            "email",
+            "teléfono"
+        ],
+        "output_types": [
+            "enlaces a perfiles"
+        ]
     }
-    
 }
